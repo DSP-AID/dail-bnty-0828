@@ -1,0 +1,43 @@
+{
+  "bounty": "bnty_0828",
+  "filed_at_utc": "2026-12-11T03:41:04Z",
+  "range_rule": "width <= 40% of point projection",
+  "predictions": [
+    {
+      "game": "Army Black Knights vs Navy Midshipmen",
+      "qb": "Jackson Gutierrez",
+      "team": "Navy",
+      "kickoff_utc": "2026-12-12T20:00:00Z",
+      "kickoff_source": "ESPN schedule API, event id 401862844",
+      "point": 112,
+      "low": 89,
+      "high": 133,
+      "games_used": 5,
+      "season_mean": 111.8
+    },
+    {
+      "game": "Youngstown State at South Dakota State (FCS quarterfinal)",
+      "qb": "Beau Brungard",
+      "team": "Youngstown State",
+      "kickoff_utc": "2026-12-12T17:00:00Z",
+      "kickoff_source": "team wiki schedule entries: SDSU 11:00 a.m. CT / YSU 12:00 p.m. ET (same instant)",
+      "point": 263,
+      "low": 210,
+      "high": 315,
+      "games_used": 12,
+      "season_mean": 262.5
+    },
+    {
+      "game": "Austin Peay at Stephen F. Austin (FCS quarterfinal)",
+      "qb": "Gavin Rutherford",
+      "team": "Stephen F. Austin",
+      "kickoff_utc": "2026-12-12T20:00:00Z",
+      "kickoff_source": "team wiki schedule entries: both sides list 2:00 p.m. CT",
+      "point": 258,
+      "low": 206,
+      "high": 309,
+      "games_used": 4,
+      "season_mean": 258.0
+    }
+  ]
+}
